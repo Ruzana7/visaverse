@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Visa Verse — визовая помощь</title>
+<meta name="description" content="Визы в Китай, Японию, Великобританию, Шенген, Австралию, Новую Зеландию, Южную Корею. Карта АТЭС, поступление в зарубежные вузы, истребование документов, открытие компании в Китае.">
+<link rel="canonical" href="https://visaverse.org/">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --bg:#faf7f2; --alt:#f2ede5; --ink:#1f2933; --muted:#52606d; --line:#e5ded3;
+  --accent:#4a6075; --accent-2:#3b4d5f; --dark:#1f2933;
+  --font:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6}
+img{max-width:100%;display:block}
+[hidden]{display:none!important}
+.wrap{max-width:1140px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+section{padding-block:72px}
+section.alt{background:var(--alt)}
+h1,h2,h3{font-weight:600;margin:0;line-height:1.15;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:clamp(1.6rem,3vw,2.2rem)}
+h3{font-size:1.12rem}
+p{margin:0}
+.eyebrow{font-size:.75rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.lead{color:var(--muted);max-width:60ch;font-size:1.05rem}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+header{position:sticky;top:0;z-index:5;background:rgba(250,247,242,.97);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.logo svg{width:22px;height:32px;flex:none}
+.logo b{font-weight:700;font-size:1.1rem;display:block;line-height:1.1}
+.logo small{display:block;font-size:.62rem;letter-spacing:.16em;color:var(--accent);font-weight:600}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-size:.92rem;font-weight:500}
+.nav ul a{color:var(--muted);text-decoration:none}
+.nav ul a:hover{color:var(--ink)}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;border:1px solid var(--accent);border-radius:3px;padding:12px 22px;font:600 .92rem var(--font);cursor:pointer}
+.btn:hover{background:var(--accent-2);border-color:var(--accent-2)}
+.btn:disabled{opacity:.6;cursor:default}
+.btn.dark{background:var(--dark);border-color:var(--dark)}
+.btn.out{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.out:hover{background:var(--ink);color:#fff}
+@media (max-width:860px){.nav ul{display:none}}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center;padding-block:72px 64px}
+.hero h1{font-size:clamp(2rem,4.4vw,3rem);margin-block:14px 18px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:40px;border-top:1px solid var(--line)}
+.facts div{padding:16px 16px 0 0}
+.facts b{display:block;font-size:.95rem}
+.facts span{font-size:.85rem;color:var(--muted)}
+@media (max-width:900px){.hero{grid-template-columns:1fr;gap:32px}}
+@media (max-width:560px){.facts{grid-template-columns:1fr}.facts div{padding:12px 0 0}}
+.head{display:grid;gap:10px;margin-bottom:36px}
+.countries{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.card{background:#fffdf9;border:1px solid var(--line);border-radius:3px;overflow:hidden;display:grid;grid-template-rows:auto 1fr}
+.card .ph{aspect-ratio:16/10;overflow:hidden;background:var(--alt)}
+.card .ph img{width:100%;height:100%;object-fit:cover}
+.card .bd{padding:20px 22px 22px;display:grid;gap:6px;align-content:start}
+.code{font-size:.72rem;font-weight:600;letter-spacing:.14em;color:var(--accent)}
+.card p{color:var(--muted);font-size:.93rem}
+.card .types{font-size:.9rem;color:var(--ink);font-weight:500}
+.card.more{background:var(--dark);border-color:var(--dark);color:#fff;grid-template-rows:none;align-content:center}
+.card.more .bd{padding:28px}
+.card.more p{color:rgba(255,255,255,.75)}
+.card.more a{color:#fff;font-weight:600;margin-top:8px}
+@media (max-width:900px){.countries{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.countries{grid-template-columns:1fr}}
+.services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.svc{background:#fffdf9;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:3px;padding:26px;display:grid;gap:10px;align-content:start}
+.svc p{color:var(--muted);font-size:.95rem}
+@media (max-width:900px){.services{grid-template-columns:1fr}}
+.pluses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;border-top:1px solid var(--line)}
+.plus{display:grid;grid-template-columns:22px minmax(0,1fr);gap:14px;padding:20px 0;border-bottom:1px solid var(--line)}
+.plus svg{width:20px;height:20px;margin-top:3px}
+.plus p{font-weight:500}
+@media (max-width:700px){.pluses{grid-template-columns:1fr}}
+.route{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;counter-reset:s}
+.step{display:grid;gap:8px;align-content:start;padding-top:18px;border-top:2px solid var(--accent)}
+.step::before{counter-increment:s;content:"0" counter(s);font-size:.85rem;font-weight:700;color:var(--accent);letter-spacing:.08em}
+.step p{color:var(--muted);font-size:.93rem}
+@media (max-width:860px){.route{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.route{grid-template-columns:1fr}}
+.contact{display:grid;grid-template-columns:.9fr 1.1fr;border:1px solid var(--line);border-radius:3px;overflow:hidden}
+.contact .side{background:var(--dark);color:#fff;padding:44px}
+.contact .side .eyebrow{color:#a9b8c6}
+.contact .side .lead{color:rgba(255,255,255,.75)}
+.contact .main{padding:44px;background:#fffdf9}
+.links{display:grid;gap:0;margin-top:28px;border-top:1px solid rgba(255,255,255,.15)}
+.links a{display:flex;gap:10px;align-items:center;text-decoration:none;color:#fff;font-weight:500;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.15)}
+.links em{font-style:normal;color:#a9b8c6;margin-left:auto}
+#form-root form{display:grid;gap:14px}
+#form-root .fld{display:grid;gap:6px}
+#form-root label{font-size:.82rem;font-weight:600;color:var(--ink)}
+#form-root .req{color:var(--accent);margin-left:4px}
+#form-root input,#form-root select,#form-root textarea{width:100%;padding:12px 14px;border-radius:3px;border:1px solid #d9d1c5;background:#fffdf9;color:var(--ink);font:inherit}
+#form-root input:focus,#form-root select:focus,#form-root textarea:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px rgba(74,96,117,.15)}
+#form-root [aria-invalid="true"]{border-color:#a5463c}
+#form-root .err{font-size:.82rem;color:#a5463c}
+#form-root .form-err{font-size:.9rem;color:#a5463c}
+#form-root .btn{justify-self:start}
+.ok{font-size:.95rem;background:var(--alt);padding:14px 16px;border-left:3px solid var(--accent)}
+@media (max-width:860px){.contact{grid-template-columns:1fr}.contact .side,.contact .main{padding:28px}}
+footer{background:var(--dark);color:rgba(255,255,255,.65);font-size:.85rem}
+footer .wrap{padding-block:28px 36px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer b{color:#fff;font-weight:600}
+/* dark navy hero */
+.hero-band{position:relative;background:#1c2f45;color:#fff;overflow:hidden}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.hero-band::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(24,40,60,.95) 0%,rgba(24,40,60,.82) 50%,rgba(24,40,60,.45) 100%)}
+.hero-band .hero{position:relative;z-index:1;grid-template-columns:minmax(0,1fr);max-width:1140px;padding-block:64px 56px}
+.hero-band .hero>div{max-width:680px}
+.hero-band .eyebrow{color:#a9bfd6}
+.hero-band .lead{color:rgba(255,255,255,.82)}
+.btn.light{background:#fff;color:#1c2f45;border-color:#fff}
+.btn.light:hover{background:#e8edf2;border-color:#e8edf2}
+.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.btn.ghost:hover{background:rgba(255,255,255,.12)}
+.hero-band .facts{border-top-color:rgba(255,255,255,.2)}
+.hero-band .facts b{color:#fff}
+.hero-band .facts span{color:rgba(255,255,255,.7)}
+@media (max-width:900px){.hero-band::after{background:rgba(24,40,60,.86)}.hero-band .hero{padding-block:44px 40px}}
+/* tighter, more compact typography and spacing */
+body{line-height:1.5;letter-spacing:-.01em;word-spacing:-.03em}
+h1,h2,h3{letter-spacing:-.02em}
+.lead{font-size:1rem}
+section{padding-block:56px}
+.head{margin-bottom:26px;gap:6px}
+.hero .cta{margin-top:22px}
+.facts{margin-top:28px}
+.card .bd{gap:4px;padding:16px 18px 18px}
+.svc{gap:6px;padding:22px}
+.plus{padding:14px 0}
+.step{gap:4px;padding-top:12px}
+.route{gap:24px}
+@media (max-width:860px){
+  section{padding-block:40px}
+  .route{gap:18px}
+  .step{padding-top:10px}
+  .contact .side,.contact .main{padding:24px}
+}
+.countries{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+@media (max-width:1000px){.countries{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.countries{grid-template-columns:1fr}}
+.services{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:1000px){.services{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.services{grid-template-columns:1fr}}
+#form-root .consent{display:grid;grid-template-columns:20px minmax(0,1fr);gap:10px;align-items:start}
+#form-root .consent input{width:18px;height:18px;margin:2px 0 0;padding:0;accent-color:var(--accent)}
+#form-root .consent label{font-weight:400;font-size:.82rem;color:var(--muted);line-height:1.45}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="Visa Verse">
+      <svg viewBox="0 0 96 140" aria-hidden="true"><rect width="96" height="140" rx="10" fill="#4A6075"/><circle cx="48" cy="58" r="26" fill="none" stroke="#fff" stroke-width="5"/><ellipse cx="48" cy="58" rx="11" ry="26" fill="none" stroke="#fff" stroke-width="4"/><line x1="22" y1="58" x2="74" y2="58" stroke="#fff" stroke-width="4"/><rect x="24" y="104" width="48" height="6" rx="3" fill="#C3CCD5"/><rect x="32" y="116" width="32" height="6" rx="3" fill="#C3CCD5"/></svg>
+      <span><b>Visa Verse</b><small>ВИЗОВАЯ ПОМОЩЬ</small></span>
+    </a>
+    <ul>
+      <li><a href="#visas">Визы</a></li>
+      <li><a href="#services">Услуги</a></li>
+      <li><a href="#how">Порядок работы</a></li>
+      <li><a href="#contact">Контакты</a></li>
+    </ul>
+    <a class="btn" href="#contact">Связаться</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero-band">
+  <img class="hero-bg" src="https://static.wixstatic.com/media/e6d414_0d12cca59e30404d91667718ceebd966~mv2.jpg" alt="">
+  <div class="wrap hero">
+    <div>
+      <div class="eyebrow">Визовая помощь · Москва и регионы</div>
+      <h1>Визы в Китай, Японию, Великобританию и другие страны</h1>
+      <p class="lead">Подготовим документы и подадим их правильно. Работаем с частными лицами, ИП и компаниями. Юридическое образование и опыт работы в визовом центре помогают нам подготовить документы без ошибок.</p>
+      <div class="cta">
+        <a class="btn light" href="#contact">Связаться с нами</a>
+        <a class="btn ghost" href="https://t.me/visa_china_msc" target="_blank" rel="noopener">Написать в Telegram</a>
+      </div>
+      <div class="facts">
+        <div><b>Без присутствия</b><span>Китай и Япония</span></div>
+        <div><b>Вся Россия</b><span>Документы через СДЭК</span></div>
+        <div><b>Для бизнеса</b><span>ИП и компании</span></div>
+      </div>
+    </div>
+  </div>
+  </div>
+
+  <section id="visas" class="alt">
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">Визы</div>
+        <h2>Страны, с которыми работаем</h2>
+      </div>
+      <div class="countries">
+        <article class="card">
+          <div class="ph"><img src="https://static.wixstatic.com/media/e6d414_988205794b484169bcac0d8efc5a049a~mv2.jpg" alt="Великая Китайская стена" loading="lazy"></div>
+          <div class="bd"><span class="code">CHN</span>
+            <h3>Китай</h3>
+            <p class="types">Бизнес, рабочие, учебные X1, X2 и другие</p>
+            <p>Подаём документы без вашего присутствия.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="ph"><img src="https://static.wixstatic.com/media/e6d414_6251245ebbe84113adcf46355181ecd2~mv2.jpg" alt="Гора Фудзи" loading="lazy"></div>
+          <div class="bd"><span class="code">JPN</span><h3>Япония</h3><p>Подаём документы без вашего присутствия.</p></div>
+        </article>
+        <article class="card">
+          <div class="ph"><img src="https://static.wixstatic.com/media/e6d414_6347fe4029584bd092cf1b06255dd56d~mv2.jpg" alt="Лондон, Вестминстер" loading="lazy"></div>
+          <div class="bd"><span class="code">GBR</span><h3>Великобритания</h3><p>Паспорт не нужно оставлять в визовом центре.</p></div>
+        </article>
+        <article class="card">
+          <div class="ph"><img src="https://static.wixstatic.com/media/e6d414_7a8c68098e9f4e79b2f24cb52ff84916~mv2.jpg" alt="Эйфелева башня, Париж" loading="lazy"></div>
+          <div class="bd"><span class="code">EU</span><h3>Шенген</h3></div>
+        </article>
+        <article class="card">
+          <div class="ph"><img src="https://static.wixstatic.com/media/e6d414_47593fb619154a4eaffb0531d0cf625a~mv2.jpg" alt="Сиднейский оперный театр" loading="lazy"></div>
+          <div class="bd"><span class="code">AUS</span><h3>Австралия</h3><p>Паспорт не нужно оставлять в визовом центре.</p></div>
+        </article>
+        <article class="card">
+          <div class="ph"><img src="https://static.wixstatic.com/media/e6d414_3996a43d5e7c46e99a5aaf643a16b854~mv2.jpg" alt="Озеро и горы Новой Зеландии" loading="lazy"></div>
+          <div class="bd"><span class="code">NZL</span><h3>Новая Зеландия</h3><p>Паспорт не нужно оставлять в визовом центре.</p></div>
+        </article>
+        <article class="card">
+          <div class="ph"><img src="https://static.wixstatic.com/media/e6d414_f2e21f9d1bc64bac968ba4b28097e8bd~mv2.jpg" alt="Дворец Кёнбоккун, Сеул" loading="lazy"></div>
+          <div class="bd"><span class="code">KOR</span><h3>Южная Корея</h3></div>
+        </article>
+        <article class="card more">
+          <div class="bd"><h3>Другие страны</h3><p>Оформляем визы и в другие страны. Напишите, куда собираетесь.</p><a href="#contact">Написать нам →</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">Услуги</div>
+        <h2>Дополнительные услуги</h2>
+      </div>
+      <div class="services">
+        <article class="svc"><span class="code">APEC</span><h3>Карта АТЭС</h3><p>Для деловых поездок без виз в 18 стран.</p></article>
+        <article class="svc"><span class="code">EDU</span><h3>Поступление в зарубежные вузы</h3><p>Китай и Греция: помощь с поступлением и документами для учёбы.</p></article>
+        <article class="svc"><span class="code">RUS</span><h3>Истребование документов</h3><p>Истребование документов из России для тех, кто находится за границей.</p></article>
+        <article class="svc"><span class="code">CHN</span><h3>Открытие компании в Китае</h3><p>Помощь с регистрацией компании в Китае.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">Преимущества</div>
+        <h2>Почему с нами удобно</h2>
+      </div>
+      <div class="pluses">
+        <div class="plus"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#4A6075" stroke-width="2.2"/></svg><p>Китай и Япония: подаём документы без вашего присутствия</p></div>
+        <div class="plus"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#4A6075" stroke-width="2.2"/></svg><p>Работаем с другими городами: документы можно передать через СДЭК</p></div>
+        <div class="plus"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#4A6075" stroke-width="2.2"/></svg><p>Работаем с частными лицами, ИП и компаниями</p></div>
+        <div class="plus"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#4A6075" stroke-width="2.2"/></svg><p>Юридическое образование и опыт работы в визовом центре</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">Порядок работы</div>
+        <h2>От заявки до визы</h2>
+      </div>
+      <div class="route">
+        <div class="step"><h3>Консультация</h3><p>Разбираем вашу поездку и подбираем подходящий тип визы.</p></div>
+        <div class="step"><h3>Список документов</h3><p>Присылаем персональный перечень документов и образцы.</p></div>
+        <div class="step"><h3>Подготовка и подача</h3><p>Заполняем анкеты, проверяем документы и подаём их.</p></div>
+        <div class="step"><h3>Получение</h3><p>Сообщаем о готовности. В другие города отправляем паспорт через СДЭК.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="padding-top:0">
+    <div class="wrap">
+      <div class="contact">
+        <div class="side">
+          <div class="eyebrow">Контакты</div>
+          <h2 style="margin-top:10px">Оставьте заявку</h2>
+          <p class="lead" style="margin-top:12px">Напишите, куда и зачем вы едете, — мы пришлём список нужных документов.</p>
+          <div class="links">
+            <a href="https://t.me/visa_china_msc" target="_blank" rel="noopener">Telegram <em>@visa_china_msc</em></a>
+          </div>
+        </div>
+        <div class="main">
+          <div id="form-root" aria-live="polite"><p class="ok">Загружаем форму…</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Visa Verse</b>
+    <span style="max-width:680px">Visa Verse оказывает консультационные услуги по подготовке документов для оформления виз. Мы не являемся визовым центром, посольством или консульством. Решение о выдаче визы принимает консульство страны назначения.<br><br>Плательщик налога на профессиональный доход (самозанятый), ИНН 041109686272.<br><a href="privacy.html" style="color:#fff">Политика обработки персональных данных</a></span>
+  </div>
+</footer>
+
+<script src="js/form.js"></script>
+</body>
+</html>
