@@ -124,12 +124,12 @@
           try{(err.details.validationError.fieldViolations||[]).forEach(function(v){
             (((v.data||{}).errors)||[]).forEach(function(x){var t=String(x.errorPath||'').split('/')[0];if(inputs[t]){inputs[t].err.textContent='Проверьте это поле';mapped=true}});
           })}catch(_){}
-          formErr.textContent=mapped?'Исправьте отмеченные поля и отправьте ещё раз.':'Не удалось отправить заявку. Проверьте интернет и попробуйте ещё раз или напишите нам в Telegram @visa_china_msc.';
+          formErr.textContent=mapped?'Исправьте отмеченные поля и отправьте ещё раз.':'Не удалось отправить заявку. Проверьте интернет и попробуйте ещё раз или напишите нам в Telegram @visa_verse.';
         });
     });
   }
 
   call('/form-schema-service/v4/forms/'+FORM_ID,{})
     .then(function(j){render(j.form)})
-    .catch(function(){root.innerHTML='';root.appendChild(el('p',{'class':'form-err'},'Форма временно недоступна. Напишите нам в Telegram @visa_china_msc.'))});
+    .catch(function(){root.innerHTML='';root.appendChild(el('p',{'class':'form-err'},'Форма временно недоступна. Напишите нам в Telegram @visa_verse.'))});
 })();
