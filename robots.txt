@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://visaverse.org/sitemap.xml
+Sitemap: http://visaverse.org/sitemap.xml
