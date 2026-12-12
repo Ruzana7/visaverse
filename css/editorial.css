@@ -113,3 +113,12 @@ footer b{font-family:var(--serif);font-size:1.15rem}
 @media (max-width:900px){.hero-band::after{background:linear-gradient(180deg,rgba(22,33,46,.55) 0%,rgba(22,33,46,.82) 45%,rgba(22,33,46,.92) 100%)!important}}
 .hero-band .facts{max-width:800px}
 @media (min-width:861px) and (max-width:1250px){.nav{flex-wrap:wrap;row-gap:6px}.nav ul{display:flex!important;order:3;width:100%;overflow-x:auto;gap:22px!important;white-space:nowrap;padding-bottom:6px;font-size:.88rem!important}}
+/* Nav: always on its own row, larger type */
+@media (min-width:861px){.nav{flex-wrap:wrap;row-gap:10px}.nav ul{display:flex!important;order:3;width:100%;justify-content:space-between;gap:20px!important;white-space:nowrap;overflow-x:auto;padding:4px 0 10px;font-size:1.02rem!important;border-top:1px solid var(--line);padding-top:12px}}
+@media (min-width:861px) and (max-width:1100px){.nav ul{justify-content:flex-start;font-size:.95rem!important}}
+.nav ul a{font-weight:500}
+@media (max-width:860px){.nav ul{font-size:1.02rem!important;gap:22px!important}}
+@media (min-width:861px){.nav ul{font-size:1.18rem!important;flex-wrap:wrap;row-gap:10px;overflow:visible}}
+@media (min-width:861px) and (max-width:1100px){.nav ul{font-size:1.08rem!important;column-gap:26px!important}}
+@media (max-width:860px){.nav ul{font-size:1.12rem!important}}
+@media (min-width:861px){.nav ul{justify-content:flex-start!important;column-gap:38px!important;row-gap:8px!important}header{position:static!important}}
