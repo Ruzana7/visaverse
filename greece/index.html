@@ -178,6 +178,11 @@ section{padding-block:56px}
 @media (min-width:861px){.nav ul{gap:15px;font-size:.87rem}.nav ul a{white-space:nowrap}.logo small{white-space:nowrap}}
 
 .nav ul a.gr{color:#1c2f45;font-weight:700;border-bottom:2px solid #4a6075;padding-bottom:2px}
+.page-hero.photo{position:relative;background:#1c2f45 url(/img/greece-parthenon.jpg) right 38% / 52% auto no-repeat;overflow:hidden}
+.page-hero.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#1c2f45 0%,#1c2f45 50%,rgba(28,47,69,.5) 62%,rgba(28,47,69,0) 76%)}
+.page-hero.photo .wrap{position:relative;z-index:1}
+.page-hero.photo .wrap>*{max-width:640px}
+@media (max-width:860px){.page-hero.photo{background-size:cover;background-position:center 30%}.page-hero.photo::after{background:rgba(28,47,69,.84)}}
 </style>
 <style>
 .page-hero{background:#1c2f45;color:#fff}
@@ -235,7 +240,7 @@ section{padding-block:56px}
 </header>
 
 <main id="top">
-  <div class="page-hero"><div class="wrap">
+  <div class="page-hero photo"><div class="wrap">
     <div class="crumbs"><a href="/">Главная</a> / Недвижимость в Греции</div>
     <div class="eyebrow">Греция</div>
     <h1>Недвижимость в Греции: покупка, продажа, Golden Visa</h1>
