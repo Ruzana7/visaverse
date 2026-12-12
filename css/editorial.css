@@ -112,3 +112,4 @@ footer b{font-family:var(--serif);font-size:1.15rem}
 .hero-band::after{background:linear-gradient(90deg,rgba(22,33,46,.96) 0%,rgba(22,33,46,.9) 42%,rgba(22,33,46,.45) 68%,rgba(22,33,46,.1) 100%)!important}
 @media (max-width:900px){.hero-band::after{background:linear-gradient(180deg,rgba(22,33,46,.55) 0%,rgba(22,33,46,.82) 45%,rgba(22,33,46,.92) 100%)!important}}
 .hero-band .facts{max-width:800px}
+@media (min-width:861px) and (max-width:1250px){.nav{flex-wrap:wrap;row-gap:6px}.nav ul{display:flex!important;order:3;width:100%;overflow-x:auto;gap:22px!important;white-space:nowrap;padding-bottom:6px;font-size:.88rem!important}}
