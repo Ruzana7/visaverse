@@ -109,3 +109,6 @@ footer b{font-family:var(--serif);font-size:1.15rem}
 .hero-band .lead.caps{font-family:"IBM Plex Sans",sans-serif!important;font-style:normal!important;text-transform:uppercase;letter-spacing:.14em;font-weight:500!important;font-size:clamp(.95rem,1.4vw,1.12rem)!important;line-height:1.9!important;color:#e9e1d3!important;max-width:60ch}
 .hero-band .lead.caps span{white-space:nowrap}
 .facts span{line-height:1.5!important;font-size:.95rem!important;margin-top:4px;display:block}
+.hero-band::after{background:linear-gradient(90deg,rgba(22,33,46,.96) 0%,rgba(22,33,46,.9) 42%,rgba(22,33,46,.45) 68%,rgba(22,33,46,.1) 100%)!important}
+@media (max-width:900px){.hero-band::after{background:linear-gradient(180deg,rgba(22,33,46,.55) 0%,rgba(22,33,46,.82) 45%,rgba(22,33,46,.92) 100%)!important}}
+.hero-band .facts{max-width:800px}
