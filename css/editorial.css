@@ -106,3 +106,5 @@ footer b{font-family:var(--serif);font-size:1.15rem}
 .grid3 .box h3,.grid4 .box h3,main .box h3{font-size:1.95rem!important;font-weight:500!important;margin-bottom:6px}
 .grid3 .box p,.grid4 .box p,main .box p{font-size:1.16rem!important;line-height:1.55}
 .adv li{font-size:1.14rem!important}
+.hero-band .lead.caps{font-family:"IBM Plex Sans",sans-serif!important;font-style:normal!important;text-transform:uppercase;letter-spacing:.14em;font-weight:500!important;font-size:clamp(.95rem,1.4vw,1.12rem)!important;line-height:1.9!important;color:#e9e1d3!important;max-width:60ch}
+.hero-band .lead.caps span{white-space:nowrap}
