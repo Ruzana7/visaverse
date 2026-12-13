@@ -137,3 +137,6 @@ footer b{font-family:var(--serif);font-size:1.15rem}
 .up-btn:hover{background:var(--accent-2)}
 @media (max-width:860px){.up-btn{right:25px;bottom:90px;width:48px;height:48px}}
 header{position:static!important;background:#f6f2eb!important;backdrop-filter:none!important}
+
+.up-btn{right:auto!important;left:50%!important;bottom:22px!important;transform:translate(-50%,10px)!important}
+.up-btn.show{transform:translate(-50%,0)!important}
