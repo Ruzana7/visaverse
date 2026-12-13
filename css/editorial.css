@@ -140,3 +140,30 @@ header{position:static!important;background:#f6f2eb!important;backdrop-filter:no
 
 .up-btn{right:auto!important;left:50%!important;bottom:22px!important;transform:translate(-50%,10px)!important}
 .up-btn.show{transform:translate(-50%,0)!important}
+/* ===== Mobile usability pass ===== */
+@media (max-width:860px){
+ /* Menu: visible grid of tappable links */
+ .nav ul{display:grid!important;grid-template-columns:1fr 1fr;gap:8px!important;padding:12px 0 14px!important;font-size:.95rem!important}
+ .nav ul li{white-space:normal}
+ .nav ul a{display:flex;align-items:center;min-height:44px;padding:8px 12px;border:1px solid var(--line);background:#fbf8f3;line-height:1.25;color:var(--ink)}
+ .nav ul a.gr{grid-column:auto;border:1px solid var(--accent)!important;background:var(--accent);color:#f6f2eb!important;font-weight:600;padding-bottom:8px}
+ .nav ul li:first-child{grid-column:1/-1}
+ .nav ul a.on{border-color:var(--ink)}
+ /* Readable small labels */
+ .eyebrow,.code{font-size:.8rem!important;letter-spacing:.22em!important}
+ .logo small{font-size:.66rem;letter-spacing:.22em}
+ /* Buttons: larger text, full width, easy to tap */
+ .btn{font-size:.86rem!important;letter-spacing:.12em;min-height:52px;display:flex!important;align-items:center;justify-content:center;gap:10px}
+ .hero-band .cta,.page-hero .cta,.final .row{display:flex;flex-direction:column;align-items:stretch;gap:12px}
+ .hero-band .cta .btn,.page-hero .cta .btn,.final .row .btn{width:100%}
+ header .btn{min-height:44px;padding:10px 16px!important;font-size:.78rem!important}
+ .svc-cta{font-size:.86rem!important;padding:10px 0 6px!important}
+ /* Body text: at least 16px */
+ body{font-size:16px}
+ .card p,.card .types,.step p,.route .step p,.plus p,.facts span,.box p,.adv li,.svc-list li,.contact p,details p,.txt p,.txt li{font-size:1.02rem!important;line-height:1.55!important}
+ .rv figcaption{font-size:.82rem!important;letter-spacing:.14em}
+ footer,footer p{font-size:.92rem!important}
+ .crumbs{font-size:.9rem}
+ /* Floating buttons a bit smaller so they cover less */
+ .tg-float{width:52px!important;height:52px!important}
+}
