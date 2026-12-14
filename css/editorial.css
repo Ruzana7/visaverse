@@ -167,3 +167,34 @@ header{position:static!important;background:#f6f2eb!important;backdrop-filter:no
  /* Floating buttons a bit smaller so they cover less */
  .tg-float{width:52px!important;height:52px!important}
 }
+/* ===== Header v4: restrained, short menu with Services dropdown ===== */
+.site-hdr{position:relative!important;z-index:50;background:var(--bg)!important;border-bottom:1px solid var(--line)}
+.hdr{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:18px;padding-bottom:18px}
+.mainnav .top{list-style:none;margin:0;padding:0;display:flex;align-items:center;gap:38px}
+.mainnav .top>li>a,.dd-btn{font:500 .78rem/1 "IBM Plex Sans",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--ink);text-decoration:none;background:none;border:0;padding:10px 0;cursor:pointer;display:inline-flex;align-items:center;gap:8px;border-bottom:1px solid transparent}
+.mainnav .top>li>a:hover,.dd-btn:hover,.mainnav .top>li>a[aria-current],.dd-btn.is-cur{border-bottom-color:var(--taupe)}
+.dd{position:relative}
+.dd-btn svg{transition:transform .2s}
+.dd.open .dd-btn svg{transform:rotate(180deg)}
+.dd-menu{list-style:none;margin:0;padding:14px 0;position:absolute;top:calc(100% + 10px);left:-24px;min-width:320px;background:#fbf8f3;border:1px solid var(--line);box-shadow:0 18px 40px rgba(22,33,46,.10);opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .18s,transform .18s,visibility .18s}
+.dd:hover .dd-menu,.dd.open .dd-menu,.dd:focus-within .dd-menu{opacity:1;visibility:visible;transform:none}
+.dd-menu a{display:block;padding:11px 24px;font-family:var(--serif);font-size:1.3rem;font-weight:500;color:var(--ink);text-decoration:none;line-height:1.2}
+.dd-menu a:hover,.dd-menu a[aria-current]{color:var(--taupe)}
+.dd-menu li:first-child a{color:var(--accent);font-weight:600}
+.menu-btn{display:none}
+.mnav{display:none}
+@media (max-width:860px){
+ .mainnav{display:none}
+ .hdr{padding-top:14px;padding-bottom:14px}
+ .menu-btn{display:inline-flex;align-items:center;gap:10px;font:500 .8rem/1 "IBM Plex Sans",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);background:none;border:1px solid var(--ink);padding:13px 18px;min-height:44px;cursor:pointer}
+ .mnav:not([hidden]){display:block;position:absolute;left:0;right:0;top:100%;height:calc(100vh - 100%);height:calc(100dvh - 72px);overflow-y:auto;background:var(--bg);border-top:1px solid var(--line);padding:26px 0 40px}
+ .mnav-eb{font-size:.74rem;letter-spacing:.28em;text-transform:uppercase;color:var(--taupe);margin:0 0 6px}
+ .mnav ul{list-style:none;margin:0;padding:0}
+ .mnav-svc a{display:block;padding:12px 0;font-family:var(--serif);font-size:1.7rem;font-weight:500;line-height:1.15;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+ .mnav-svc li:first-child a{color:var(--accent);font-weight:600}
+ .mnav-svc a[aria-current]{color:var(--taupe)}
+ .mnav-more{display:flex;gap:26px;margin-top:26px!important}
+ .mnav-more a{font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);text-decoration:none;padding:10px 0;display:inline-block}
+ .mnav-tg{display:inline-block;margin-top:22px;font-size:.84rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);border-bottom:1px solid var(--accent);padding-bottom:4px}
+ html.mnav-open,html.mnav-open body{overflow:hidden}
+}
